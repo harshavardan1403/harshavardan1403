@@ -21,7 +21,7 @@ Alongside my RF work, I’m actively transitioning into **Core Digital Signal Pr
 - Signal Detection and Classification
 - Signal Characterization
 - Computational Electromagnetics
-
+  
 I regularly work on simulation-based learning using **python** and maintain a dedicated DSP repository documenting my progress.
 
 ---
@@ -33,7 +33,7 @@ I regularly work on simulation-based learning using **python** and maintain a de
 - Array Signal Processing  
 - Statistical Signal Processing  
 - Link budget estimation and analysis
-- 
+  
 
 ---
 
@@ -43,7 +43,7 @@ I regularly work on simulation-based learning using **python** and maintain a de
 👉 **DSP using Python**
 
 - Bi-weekly python simulation updates  
-- 
+  
 
 > This repo represents my structured transition from RF systems into Signal Processing research.
 
