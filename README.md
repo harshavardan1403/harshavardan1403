@@ -5,7 +5,7 @@
 
 <!-- TYPING INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=RF+%26+Signal+Processing+Engineer;Photonics+Engineering+Learner;MEEP+Simulation+Enthusiast;Neuromorphic+Computing+Enthusiast;Optical+Computing+Enthusiast;Always+learning+new+physics+%26+systems&center=true&width=800&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=RF+%26+Signal+Processing+Engineer;DSP+Enthusiast;DSP+prototyping+using+python;Neuromorphic+Computing+Enthusiast;Optical+Computing+Enthusiast;Always+learning+new+physics+%26+systems&center=true&width=800&height=45">
 </p>
 
 ---
@@ -14,15 +14,15 @@
 
 I’m an **RF & Signal Processing Engineer** working at Bharat Electronics Limited (BEL), where I work on **Digital Signal Processing**, **Signal Classification and characterization**.
 
-Alongside my RF work, I’m actively transitioning into **Integrated Photonics Engineering**, with a strong focus on:
+Alongside my RF work, I’m actively transitioning into **Core Digital Signal Processing**, with a strong focus on:
 
-- Photonic Integrated Circuits (PICs)
-- Silicon Photonics
-- Optical Communication Systems
+- Modulators/ Demodulators
+- Encoders/ Decoders
+- Signal Detection and Classification
+- Signal Characterization
 - Computational Electromagnetics
-- Waveguide & device-level simulations
 
-I regularly work on simulation-based learning using **MEEP (FDTD)** and maintain a dedicated photonics repository documenting my progress.
+I regularly work on simulation-based learning using **python** and maintain a dedicated DSP repository documenting my progress.
 
 ---
 
@@ -30,23 +30,22 @@ I regularly work on simulation-based learning using **MEEP (FDTD)** and maintain
 
 - Digital Signal Processing 
 - Signal modulation & spectrum characterization  
-- Photonic Integrated Circuits (PIC) fundamentals  
-- FDTD simulations using MEEP  
-- Optical waveguide behavior & device modeling  
+- Array Signal Processing  
+- Statistical Signal Processing  
+- Link budget estimation and analysis
+- 
 
 ---
 
 ## 📘 Photonics Learning Journey
 
 📌 Active repository:
-👉 **photonic-integrated-circuits**
+👉 **DSP using Python**
 
-- Bi-weekly MEEP simulation updates  
-- Waveguide propagation studies  
-- Photonic device modeling experiments  
-- FDTD-based optical structure simulations  
+- Bi-weekly python simulation updates  
+- 
 
-> This repo represents my structured transition from RF systems into integrated photonics research.
+> This repo represents my structured transition from RF systems into Signal Processing research.
 
 ---
 
@@ -64,10 +63,6 @@ I regularly work on simulation-based learning using **MEEP (FDTD)** and maintain
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="36" height="36" title="MATLAB"/>
 </a>
 
-<a href="https://meep.readthedocs.io/">
-<img src="https://github.com/NanoComp/meep/blob/master/doc/docs/images/Meep-banner.png" width="100" height="36" title="MEEP (FDTD)"/>
-</a>
-
 <a href="https://www.cadence.com/">
 <img src="https://logos-world.net/wp-content/uploads/2022/06/Cadence-Emblem.png" width="50" height="36" title="Cadence Virtuoso"/>
 </a>
@@ -80,16 +75,15 @@ I regularly work on simulation-based learning using **MEEP (FDTD)** and maintain
 
 - Neuromorphic Computing  
 - Signal Processing & Characterization  
-- Integrated Photonics & Silicon Photonics  
-- Optical Waveguide Design  
-- Optical Computing  
+- Array Signal Processing  
+- Algorithm oriented hardware design  
+- AI ML for Signal processing 
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🔬 **photonic-integrated-circuits** → MEEP-based photonics simulations (ongoing)
-- ⚡ Hybrid Logic MAC Architecture (Neuromorphic Computing)
+- 🔬 Hybrid Logic based MAC Architecture Neuromorphic Computing (UG Thesis)
 - 🔋 Active Inductor Based LNA Design
 - 🔐 Cellular Automata Stream Cipher for Resource-Constraint Environments
 - 🔌 Bidirectional Converter for EV Applications
@@ -138,7 +132,7 @@ I regularly work on simulation-based learning using **MEEP (FDTD)** and maintain
 ## 🎯 Current Direction
 
 - Strengthening RF & signal processing fundamentals  
-- Building practical expertise in **Integrated Photonics**  
+- Building practical expertise in **Core DSP**  
 - Expanding simulation skills in **MEEP & EM modeling**  
 - Developing a research-oriented GitHub portfolio  
 
