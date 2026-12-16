@@ -5,7 +5,7 @@
 
 <!-- TYPING INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=RF+%26+Signal+Processing+Engineer;DSP+Enthusiast;DSP+prototyping+using+python;Neuromorphic+Computing+Enthusiast;Optical+Computing+Enthusiast;Always+learning+new+physics+%26+systems&center=true&width=800&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Digital+Communication+Engineer;RF+%26+Signal+Processing+Engineer;DSP+Enthusiast;DSP+prototyping+using+python;Neuromorphic+Computing+Enthusiast;Optical+Computing+Enthusiast;Always+learning+new+physics+%26+systems&center=true&width=800&height=45">
 </p>
 
 ---
