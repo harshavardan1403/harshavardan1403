@@ -12,15 +12,15 @@
 
 ## 👋 About Me
 
-I’m an **RF & Signal Processing Engineer** working at Bharat Electronics Limited (BEL), where I work on **Digital Signal Processing**, **Signal Classification and characterization**.
+I’m an **Digital Communication Engineer** working at Bharat Electronics Limited (BEL), where I work on **RF frontend systems**, **RF receiver chain**, **Signal Classification and characterization**, and **Signal Analysis**.
 
-Alongside my RF work, I’m actively transitioning into **Core Digital Signal Processing**, with a strong focus on:
+Alongside my RF work, I’m actively transitioning into *Digital Signal Processing**, with a strong focus on:
 
 - Modulators/ Demodulators
 - Encoders/ Decoders
 - Signal Detection and Classification
 - Signal Characterization
-- Computational Electromagnetics
+- Fixed point arithematics
   
 I regularly work on simulation-based learning using **python** and maintain a dedicated DSP repository documenting my progress.
 
@@ -37,7 +37,7 @@ I regularly work on simulation-based learning using **python** and maintain a de
 
 ---
 
-## 📘 Photonics Learning Journey
+## 📘 Signal Processing Learning Journey
 
 📌 Active repository:
 👉 **DSP using Python**
